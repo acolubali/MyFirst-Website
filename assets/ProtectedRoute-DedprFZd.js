@@ -1,0 +1,1 @@
+import{i as e,t,u as n}from"./jsx-runtime-DCGZygGX.js";var r=n(),i=t();function a(t){let n=(0,r.c)(3),{children:a}=t,o;n[0]===Symbol.for(`react.memo_cache_sentinel`)?(o=localStorage.getItem(`token`),n[0]=o):o=n[0];let s=o,c;return n[1]===a?c=n[2]:(c=s?a:(0,i.jsx)(e,{to:`/login`}),n[1]=a,n[2]=c),c}export{a as default};
